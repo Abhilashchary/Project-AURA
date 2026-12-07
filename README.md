@@ -18,7 +18,7 @@ cd software
 python -m unittest discover -s tests -v
 python -m aura.server
 ```
-Open http://127.0.0.1:8765 . Optional vision model requires additional installation. New supervisor, dock and tasks are standalone functions, not connected to browser or motors. `python r6/propulsion.py` from repo root reproduces the sensitivity table.
+Open http://127.0.0.1:8765 . Optional vision model requires additional installation. New supervisor, dock and tasks are accessible in separate browser lab panels; not connected to the original 2D world or motors. `python r6/propulsion.py` from repo root reproduces the sensitivity table.
 
 ## Publication and storage
 Private draft; no open-source license grant yet. Use a private repository while reviewing IP and safety. No secrets or personal recordings belong in Git. See `r10/GITHUB.md`. No paid services required for local artifacts.

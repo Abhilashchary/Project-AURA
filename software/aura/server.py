@@ -3,8 +3,12 @@ from http.server import BaseHTTPRequestHandler,ThreadingHTTPServer
 import json,pathlib,secrets,threading,math
 from .assistant import Assistant
 from .sim import World
+from .supervisor import Supervisor, Sample
+from .docking import DockInput, decision
+from .tasks import summarize_text, table_stats, draft_email
+from dataclasses import asdict, fields
 ROOT=pathlib.Path(__file__).resolve().parents[1]
-TOKEN=secrets.token_urlsafe(32);ASSISTANT=Assistant();WORLD=World();LOCK=threading.Lock()
+TOKEN=secrets.token_urlsafe(32);ASSISTANT=Assistant();WORLD=World();SUPERVISOR=Supervisor();LOCK=threading.Lock()
 class Handler(BaseHTTPRequestHandler):
     def log_message(self,*args):pass # never log conversation or image
     def send(self,status,body,kind='application/json'):
@@ -26,6 +30,28 @@ class Handler(BaseHTTPRequestHandler):
             d=json.loads(self.rfile.read(n));
             if not isinstance(d,dict):raise ValueError('Expected JSON object')
             if self.path=='/ask':return self.send(200,ASSISTANT.ask(d.get('text'),d.get('image')))
+            if self.path=='/task':
+                kind=d.get('kind')
+                if kind=='extract': result=summarize_text(d.get('text'),d.get('limit',4))
+                elif kind=='stats': result=table_stats(d.get('text'),d.get('column'))
+                elif kind=='email': result=draft_email(d.get('subject'),d.get('points'))
+                else: raise ValueError('Unknown local task')
+                return self.send(200,{'result':result})
+            if self.path in ('/supervisor','/dock'):
+                cls=Sample if self.path=='/supervisor' else DockInput
+                sample=d.get('sample',{})
+                if not isinstance(sample,dict): raise ValueError('Expected sample object')
+                defaults=cls()
+                for k,v in sample.items():
+                    if k not in {f.name for f in fields(cls)}: raise ValueError('Unknown sample field')
+                    expected=type(getattr(defaults,k))
+                    if expected is bool and type(v) is not bool: raise ValueError('Expected boolean')
+                    if expected is int and type(v) is not int: raise ValueError('Expected integer')
+                    if expected is float and (type(v) not in (int,float) or not math.isfinite(v)): raise ValueError('Expected finite number')
+                with LOCK:
+                    if self.path=='/dock':return self.send(200,{'mode':decision(cls(**sample))})
+                    if d.get('reset') is True:SUPERVISOR.reset_on_ground(disarmed=True,operator_confirmed=True) # simulated ground reset only
+                    return self.send(200,asdict(SUPERVISOR.step(cls(**sample))))
             if self.path=='/sim':
                 with LOCK:
                     if d.get('reset') is True:WORLD.__dict__.update(World().__dict__)

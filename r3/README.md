@@ -1,5 +1,5 @@
 # R3 Navigation and safety integration (simulation alpha)
-New `software/aura/supervisor.py` is an independent, deterministic request generator. Unlike R1, it requires fresh obstacle readings in six directions, explicit target consent, and latches major faults. It issues no MAVLink, serial, motor or network commands. R1 browser demo retains its original policy; this new module is exercised separately by tests. No actual obstacle array exists.
+New `software/aura/supervisor.py` is an independent, deterministic request generator. Unlike R1, it requires fresh obstacle readings in six directions, explicit target consent, and latches major faults. It issues no MAVLink, serial, motor or network commands. R1 browser demo retains its original policy; this new module is exercised separately by tests and the browser safety lab. No actual obstacle array exists.
 
 ## Sensor and authority interface
 | Data | Proposed source | Verification |

@@ -10,3 +10,10 @@ function draw(s){const w=s.world,c=s.command;ctx.clearRect(0,0,520,360);ctx.fill
 async function tick(){try{const d={enabled,tx,ty,visible:$('visible').checked,link:$('link').checked,estimator:$('estimator').checked,obstacle:Number($('obstacle').value)};if(reset){d.reset=true;reset=false;}if(batteryDirty){d.battery=Number($('battery').value);batteryDirty=false;}draw(await post('/sim',d));}catch(e){$('telemetry').textContent=e.message;}setTimeout(tick,100);}
 fetch('/token').then(r=>r.json()).then(j=>{token=j.token;tick();}).catch(e=>$('status').textContent=e.message);
 window.addEventListener('pagehide',()=>{if(stream)stream.getTracks().forEach(t=>t.stop());});
+
+$('runtask').onclick=async()=>{try{let kind=$('taskkind').value,text=$('tasktext').value,param=$('taskparam').value;const r=await post('/task',{kind,text,column:param,subject:param,points:text.split('\n').filter(Boolean)});$('taskresult').textContent=typeof r.result==='string'?r.result:JSON.stringify(r.result,null,2);}catch(e){$('taskresult').textContent=e.message;}};
+const faults={nominal:{},stale:{sensor_age:1},consent:{consent:false},side:{left:.3},battery:{battery:19},link:{link:false}};
+async function runsuper(reset=false){try{$('labresult').textContent=JSON.stringify(await post('/supervisor',{reset,sample:reset?{enabled:false}:faults[$('fault').value]}),null,2);}catch(e){$('labresult').textContent=e.message;}}
+$('runsuper').onclick=()=>runsuper();$('resetsuper').onclick=()=>runsuper(true);
+const docks={align:{},land:{aligned:true},armed:{landed:true,contact_ok:true,charger_ready:true},ready:{landed:true,disarmed:true,contact_ok:true,charger_ready:true},hot:{temperature_c:50}};
+$('rundock').onclick=async()=>{try{$('labresult').textContent=JSON.stringify(await post('/dock',{sample:{requested:true,...docks[$('dockcase').value]}}),null,2);}catch(e){$('labresult').textContent=e.message;}};

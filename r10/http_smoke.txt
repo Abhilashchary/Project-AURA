@@ -1,0 +1,5 @@
+PASS new UI served
+PASS task endpoint
+PASS supervisor fault endpoint
+PASS simulated reset endpoint
+PASS dock endpoint
