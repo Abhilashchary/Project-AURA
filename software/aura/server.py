@@ -41,10 +41,10 @@ class Handler(BaseHTTPRequestHandler):
                 cls=Sample if self.path=='/supervisor' else DockInput
                 sample=d.get('sample',{})
                 if not isinstance(sample,dict): raise ValueError('Expected sample object')
-                defaults=cls()
+                schema={f.name:f.type for f in fields(cls)}
                 for k,v in sample.items():
-                    if k not in {f.name for f in fields(cls)}: raise ValueError('Unknown sample field')
-                    expected=type(getattr(defaults,k))
+                    if k not in schema: raise ValueError('Unknown sample field')
+                    expected=schema[k]
                     if expected is bool and type(v) is not bool: raise ValueError('Expected boolean')
                     if expected is int and type(v) is not int: raise ValueError('Expected integer')
                     if expected is float and (type(v) not in (int,float) or not math.isfinite(v)): raise ValueError('Expected finite number')

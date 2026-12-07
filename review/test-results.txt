@@ -1,0 +1,51 @@
+test_calc (test_core.TestAssistant.test_calc) ... ok
+test_demo (test_core.TestAssistant.test_demo) ... ok
+test_large_result (test_core.TestAssistant.test_large_result) ... ok
+test_notes (test_core.TestAssistant.test_notes) ... ok
+test_reject_code (test_core.TestAssistant.test_reject_code) ... ok
+test_disabled (test_core.TestControl.test_disabled) ... ok
+test_estimator (test_core.TestControl.test_estimator) ... ok
+test_latch (test_core.TestControl.test_latch) ... ok
+test_link (test_core.TestControl.test_link) ... ok
+test_low_battery (test_core.TestControl.test_low_battery) ... ok
+test_nan (test_core.TestControl.test_nan) ... ok
+test_near (test_core.TestControl.test_near) ... ok
+test_obstacle (test_core.TestControl.test_obstacle) ... ok
+test_sim (test_core.TestControl.test_sim) ... ok
+test_speed (test_core.TestControl.test_speed) ... ok
+test_stale (test_core.TestControl.test_stale) ... ok
+test_turn (test_core.TestControl.test_turn) ... ok
+test_wrong_id (test_core.TestControl.test_wrong_id) ... ok
+test_align (test_r3_r5.Dock.test_align) ... ok
+test_charge (test_r3_r5.Dock.test_charge) ... ok
+test_full (test_r3_r5.Dock.test_full) ... ok
+test_hot (test_r3_r5.Dock.test_hot) ... ok
+test_idle (test_r3_r5.Dock.test_idle) ... ok
+test_land (test_r3_r5.Dock.test_land) ... ok
+test_marker (test_r3_r5.Dock.test_marker) ... ok
+test_no_charge_armed (test_r3_r5.Dock.test_no_charge_armed) ... ok
+test_all_clearances (test_r3_r5.Navigation.test_all_clearances) ... ok
+test_bad_data (test_r3_r5.Navigation.test_bad_data) ... ok
+test_battery (test_r3_r5.Navigation.test_battery) ... ok
+test_bounds (test_r3_r5.Navigation.test_bounds) ... ok
+test_landing_blocked (test_r3_r5.Navigation.test_landing_blocked) ... ok
+test_latching (test_r3_r5.Navigation.test_latching) ... ok
+test_no_consent (test_r3_r5.Navigation.test_no_consent) ... ok
+test_nominal (test_r3_r5.Navigation.test_nominal) ... ok
+test_sensor_stale (test_r3_r5.Navigation.test_sensor_stale) ... ok
+test_stale (test_r3_r5.Navigation.test_stale) ... ok
+test_stop (test_r3_r5.Navigation.test_stop) ... ok
+test_turn (test_r3_r5.Navigation.test_turn) ... ok
+test_wrong_id (test_r3_r5.Navigation.test_wrong_id) ... ok
+test_zone (test_r3_r5.Navigation.test_zone) ... ok
+test_bad_stats (test_r3_r5.Tasks.test_bad_stats) ... ok
+test_email (test_r3_r5.Tasks.test_email) ... ok
+test_extract (test_r3_r5.Tasks.test_extract) ... ok
+test_injection (test_r3_r5.Tasks.test_injection) ... ok
+test_stats (test_r3_r5.Tasks.test_stats) ... ok
+test_fractional_sensor_values_and_invalid_types (test_review.DockApiTests.test_fractional_sensor_values_and_invalid_types) ... ok
+
+----------------------------------------------------------------------
+Ran 46 tests in 0.509s
+
+OK
