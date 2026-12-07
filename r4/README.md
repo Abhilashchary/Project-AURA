@@ -1,0 +1,6 @@
+# R4 Multimodal computing alpha
+Run the existing R1 local server from `software` for voice/camera interaction; optional local Ollama vision requires a compatible installed model and remains untested here. Browser speech recognition may send audio to a provider; verify browser settings before use. Camera snapshots are opt-in; no face recognition. New `aura/tasks.py` supplies tested text extraction, numerical CSV analysis and email draft functions, callable in Python, not yet wired into the browser. They operate on user-supplied strings, cannot send email, and have no shell access. Text extraction is not intelligent summarization.
+
+Production target: separate user identity, permission broker, explicit consent for audio/camera, retention control, local encrypted storage, and sandboxed tools. Separate UI process from flight system. Display intensive tasks use an external phone/laptop/monitor; no onboard projector. Internet, browsing, office applications and calls are integration proposals, not implemented. No paid API credentials needed for deterministic features.
+
+Model output is untrusted. Do not execute commands from model answers, retrieved webpages or camera text. Explicitly approve any future external message, file write or purchase through a separate permission interface. Source: https://docs.ollama.com/capabilities/vision .

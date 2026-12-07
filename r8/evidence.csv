@@ -1,0 +1,9 @@
+ID,Source,URL,Finding,Limit
+E01,Festo eMotionSpheres,https://www.festo.com/in/en/e/about-festo/research-and-development/bionic-learning-network/bionic-flying-objects/emotionspheres-id_33514,95 cm helium spheres demonstrated,Not compact consumer assistant
+E02,Festo FreeMotionHandling,https://www.festo.com/ca/en/e/about-festo/research-and-development/bionic-learning-network/bionic-flying-objects/freemotionhandling-id_33370,Flying helium sphere with gripper,Research demonstrator
+E03,SpICED 2022,https://doi.org/10.3390/drones6090260,Enclosed impeller spherical blimp research,No AURA integration or safety qualification
+E04,Nature 2018,https://doi.org/10.1038/s41586-018-0707-9,Electroaerodynamic fixed wing flight demonstrated,Not compact untethered hover
+E05,PX4 Offboard docs,https://docs.px4.io/main/en/flight_modes_mc/offboard,Heartbeat and failsafe requirements,Version specific and not implemented
+E06,PX4 precision landing,https://docs.px4.io/main/en/advanced_features/precland,Stationary or moving target precision landing support,Requires actual estimator and validation
+E07,Indian Ministry of Civil Aviation,https://www.civilaviation.gov.in/sdit-section,Drone regulatory and certification guidance,Applicability to intended indoor operation requires legal review
+E08,Ollama vision docs,https://docs.ollama.com/capabilities/vision,Models can accept images and text,Compatible model and hardware needed

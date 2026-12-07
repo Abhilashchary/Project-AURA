@@ -1,0 +1,15 @@
+ID,Source,Destination,Interface,Power / signal,Check before connection
+W01,4S pack,Power module and distribution,Matched polarized connector,12-16.8 V typical pack operating range,Verify polarity voltage current rating fuse strategy and cell limits
+W02,Distribution,4-in-1 ESC,Manufacturer power leads,Raw battery voltage,Inspect soldering insulation and strain relief
+W03,ESC channels 1-4,Corresponding motors,Three phase leads per motor,Switched motor power,No props; verify mapping and direction in QGC
+W04,Power module,Pixhawk POWER port,Vendor matched 6-pin cable,Regulated supply plus current and voltage sensing,Confirm exact module and Pixhawk pinout no repinning by color
+W05,Pixhawk motor output bank,ESC signal harness,Vendor adapter,Signal plus common signal ground,Confirm pinout protocol and output mapping; do not connect ESC BEC to FC by assumption
+W06,Pixhawk CAN,H-Flow,Pixhawk-standard 4-pin CAN harness,CAN H CAN L supply ground,Verify connector orientation supply termination and bus bitrate
+W07,RC receiver,Pixhawk supported RC port,Receiver-specific adapter,RC protocol and receiver supply,Confirm voltage protocol failsafe and independent mode switch
+W08,Distribution,5 V buck regulator,Protected accessory branch,Raw battery input,Verify current margin fuse rating and polarity
+W09,5 V buck,Pi Zero 2 W power USB,Regulated USB power cable,5 V nominal,Verify under load before Pi attached
+W10,Pi CSI port,Camera Module 3 Wide,22-to-15 pin Zero camera ribbon,CSI camera signals,Power off before cable insertion; check latch orientation
+W11,5 V buck,LED module via switch,Rated branch wiring,5 V nominal <=3 W,Use current-limited module; never drive directly from GPIO
+W12,Pi Wi-Fi,Station isolated Wi-Fi,Authenticated snapshot HTTP on private network only,Data only,No camera server exposed to internet; token not in URL
+W13,Pixhawk USB,Ground-station computer during bench,USB data,QGC configuration,Remove flight props and prevent cable snag
+W14,Pack removed,External balance charger,Vendor power and balance connectors,4S LiPo charging,Correct chemistry cell count current and supervision

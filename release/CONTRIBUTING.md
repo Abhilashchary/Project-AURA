@@ -1,0 +1,2 @@
+# Proposed contributor process
+Submit reproducible evidence with source URL, version/date, assumptions and limitations. Separate proposed targets, calculated values and measured results. Do not claim physical validation without data. All changes to flight hardware or software require a named engineering reviewer and safety gate. Keep personal data and camera samples out of the repository. Report defects with steps to reproduce; avoid publishing security credentials. Licensing and public repository owner approval remain pending. No promise of equity, royalty or employment.

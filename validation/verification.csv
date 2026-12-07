@@ -1,0 +1,15 @@
+ID,Test,Acceptance,Status
+V01,Mass,<=900 g including payload,Not measured
+V02,Geometry,300 mm diagonal and reviewed dynamic clearance,CAD only
+V03,Thrust,>=450 gf per motor measured at minimum allowed pack voltage,Not measured
+V04,Hover endurance,>=8 min with 20 percent reserve,Model only
+V05,Light,100-250 lm and thermal/glare approval,Not measured
+V06,Payload retention,3x static proof and loaded/unloaded CG,Not measured
+V07,Assistant tools,Arithmetic and notes tests,Tested by unit suite
+V08,Multimodal AI,Consented image explained accurately,Not tested with model
+V09,Follow simulation,Limits speed and approaches target without overshoot,Tested by unit suite
+V10,Fault handling,Stale and invalid observations hold; low battery/link/estimator latch landing,Tested by unit suite
+V11,Privacy,Local UI plus consent and no image persistence,Code review only
+V12,Containment,Independent fragment and contact protection qualification,Blocked
+V13,Physical pilot/FC failsafe,Independent takeover and safe recovery,Blocked
+V14,Physical autonomous navigation,Dummy target and multidirectional obstacle validation,Blocked
