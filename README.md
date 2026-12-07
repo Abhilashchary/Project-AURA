@@ -1,3 +1,7 @@
+# Project AURA | v0.5-alpha engineering review
+
+Start with [the review whitepaper](review/AURA-whitepaper.pdf), [the collaboration presentation](review/AURA-collaboration.pptx), and [physical validation gates](review/validation.csv). The revised aircraft budget is 1033.09 g. The files below document the inherited design. Use review/aircraft-bom.csv together with review/system-bom.csv for prototype planning. Purchase-level part numbers, harness pin assignments and structural release require hardware selection.
+
 # Project AURA — Integrated engineering alpha v0.4
 Initiative originator: Resol | Zero founder expenditure | 7 December 2026
 
