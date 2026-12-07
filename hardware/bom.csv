@@ -1,7 +1,7 @@
 ID,Subsystem,Qty,Reference or specification,Unit_mass_g_est,Total_mass_g_est,Status,Acceptance / sourcing note
 B01,Structure,1,300 mm X frame for 5 inch props,120,120,candidate,Measured diagonal and manufacturer load guidance required
 B02,Guards,4,Professionally rated full propeller containment assemblies,18,72,unresolved,Geometry compatible; actual mass and impact test required
-B03,Propulsion,4,2207-class brushless motor suitable for 4S and 5 inch props,32,128,candidate,Measured >=450 gf each with chosen prop and guards
+B03,Propulsion,4,2207-class brushless motor suitable for 4S and 5 inch props,32,128,candidate,Legacy mass target superseded; apply review/performance.json to selected guarded assembly
 B04,Propulsion,4,5 inch propeller matched to motor and ESC,4,16,candidate,Two CW and two CCW as specified by FC setup
 B05,Propulsion,1,4-in-1 ESC 4S rated 30 A/channel or equivalent,25,25,candidate,Match measured current and PWM or DShot compatibility
 B06,Power,1,4S 2200 mAh LiPo with verified discharge capability,210,210,candidate,Measure weight and sag; use external balance charger

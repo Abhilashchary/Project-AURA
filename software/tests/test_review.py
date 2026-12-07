@@ -27,3 +27,14 @@ class DockApiTests(unittest.TestCase):
             finally:
                 server.shutdown()
                 worker.join()
+
+
+class NavigationTrialTests(unittest.TestCase):
+    def test_nominal_standoff_and_withdrawal(self):
+        from aura.navigation_trial import trial
+        history = trial()
+        self.assertGreater(history[-1][4], 2)
+        self.assertLess(history[-1][4], 2.11)
+        stopped = trial(revoke_at=10)
+        self.assertEqual(stopped[10][1:3], stopped[-1][1:3])
+        self.assertEqual(stopped[-1][3], 'HOLD')

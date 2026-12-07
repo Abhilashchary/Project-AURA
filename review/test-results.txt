@@ -44,8 +44,9 @@ test_extract (test_r3_r5.Tasks.test_extract) ... ok
 test_injection (test_r3_r5.Tasks.test_injection) ... ok
 test_stats (test_r3_r5.Tasks.test_stats) ... ok
 test_fractional_sensor_values_and_invalid_types (test_review.DockApiTests.test_fractional_sensor_values_and_invalid_types) ... ok
+test_nominal_standoff_and_withdrawal (test_review.NavigationTrialTests.test_nominal_standoff_and_withdrawal) ... ok
 
 ----------------------------------------------------------------------
-Ran 46 tests in 0.509s
+Ran 47 tests in 0.512s
 
 OK
