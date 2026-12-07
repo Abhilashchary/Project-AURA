@@ -1,3 +1,7 @@
+# Project AURA by Resol
+
+A research prototype for a flying work light, camera and personal computer. Start with **site/index.html** for the illustrated design guide, **review/** for the current budget and test results, and **LICENSE.md** for reuse terms. For local operation follow the commands below. Earlier private-release notes are preserved as project history.
+
 # Project AURA | v0.5-alpha engineering review
 
 Start with [the review whitepaper](review/AURA-whitepaper.pdf), [the collaboration presentation](review/AURA-collaboration.pptx), and [physical validation gates](review/validation.csv). The revised aircraft budget is 1033.09 g. The files below document the inherited design. Use review/aircraft-bom.csv together with review/system-bom.csv for prototype planning. Purchase-level part numbers, harness pin assignments and structural release require hardware selection.
