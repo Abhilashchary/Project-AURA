@@ -20,4 +20,5 @@ jobs:
           git config user.name 'Project AURA'
           git config user.email 'aura@users.noreply.github.com'
           git merge --allow-unrelated-histories --no-edit refs/remotes/aura/main
-          git push --atomic origin HEAD:main --tags
+          git push origin HEAD:main
+          git push origin --tags
