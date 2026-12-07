@@ -1,0 +1,124 @@
+{
+  "parts": {
+    "camera_carrier": {
+      "watertight": true,
+      "winding_consistent": true,
+      "connected_bodies": 1,
+      "volume_mm3": 2495.96,
+      "solid_PLA_g": 3.09,
+      "bounds_mm": [
+        [
+          0.0,
+          -18.0,
+          0.0
+        ],
+        [
+          20.0,
+          18.0,
+          31.0
+        ]
+      ]
+    },
+    "cover": {
+      "watertight": true,
+      "winding_consistent": true,
+      "connected_bodies": 1,
+      "volume_mm3": 48632.76,
+      "solid_PLA_g": 60.3,
+      "bounds_mm": [
+        [
+          -75.0,
+          -60.0,
+          0.0
+        ],
+        [
+          75.0,
+          60.0,
+          78.25
+        ]
+      ]
+    },
+    "lower_trim": {
+      "watertight": true,
+      "winding_consistent": true,
+      "connected_bodies": 1,
+      "volume_mm3": 10679.1,
+      "solid_PLA_g": 13.24,
+      "bounds_mm": [
+        [
+          -70.0,
+          -55.0,
+          0.0
+        ],
+        [
+          70.0,
+          55.0,
+          3.0
+        ]
+      ]
+    },
+    "upper_tray": {
+      "watertight": true,
+      "winding_consistent": true,
+      "connected_bodies": 1,
+      "volume_mm3": 13433.09,
+      "solid_PLA_g": 16.66,
+      "bounds_mm": [
+        [
+          -67.0,
+          -27.0,
+          0.0
+        ],
+        [
+          67.0,
+          27.0,
+          2.0
+        ]
+      ]
+    }
+  },
+  "shell_to_guard_plan_clearance_mm": 7.83,
+  "clearance_method": "36000-point elliptical perimeter sample, nominal rigid geometry only",
+  "mass_reconciliation_g": {
+    "R1_except_old_accessories_and_reserve": 788.0,
+    "FC_revision_delta": 6.8,
+    "new_solid_parts": 93.29,
+    "retention_and_mount_allowance": 20,
+    "unallocated_reserve": 50,
+    "estimated_without_reserve": 908.09,
+    "design_budget": 958.09
+  },
+  "endurance_without_reserve": {
+    "mass_g": 908.0899999999999,
+    "disk_area_m2": 0.05067074790974978,
+    "induced_ideal_w": 76.20615943195554,
+    "estimated_total_w": 170.76283214990738,
+    "hover_min": 9.15234293272904,
+    "required_static_gf_per_motor": 454.04499999999996,
+    "nominal_current_a": 11.538029199318066,
+    "helium_diameter_m": 1.1820803298370508,
+    "rotor_center_gap_mm": 85.13203435596424,
+    "envelope_mm": 362.13203435596427
+  },
+  "endurance_at_budget": {
+    "mass_g": 958.0899999999999,
+    "disk_area_m2": 0.05067074790974978,
+    "induced_ideal_w": 82.58595517230098,
+    "estimated_total_w": 184.05407327562705,
+    "hover_min": 8.491417615406618,
+    "required_static_gf_per_motor": 479.04499999999996,
+    "nominal_current_a": 12.436086032136963,
+    "helium_diameter_m": 1.2033892529211205,
+    "rotor_center_gap_mm": 85.13203435596424,
+    "envelope_mm": 362.13203435596427
+  },
+  "not_validated": [
+    "actual part mass",
+    "cabling and support geometry",
+    "landing gear",
+    "guard rating",
+    "airflow",
+    "thermal performance",
+    "flight"
+  ]
+}

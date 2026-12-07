@@ -1,0 +1,20 @@
+ID,Subsystem,Qty,Reference or specification,Unit_mass_g_est,Total_mass_g_est,Status,Acceptance / sourcing note
+B01,Structure,1,300 mm X frame for 5 inch props,120,120,candidate,Measured diagonal and manufacturer load guidance required
+B02,Guards,4,Professionally rated full propeller containment assemblies,18,72,unresolved,Geometry compatible; actual mass and impact test required
+B03,Propulsion,4,2207-class brushless motor suitable for 4S and 5 inch props,32,128,candidate,Legacy mass target superseded; apply review/performance.json to selected guarded assembly
+B04,Propulsion,4,5 inch propeller matched to motor and ESC,4,16,candidate,Two CW and two CCW as specified by FC setup
+B05,Propulsion,1,4-in-1 ESC 4S rated 30 A/channel or equivalent,25,25,candidate,Match measured current and PWM or DShot compatibility
+B06,Power,1,4S 2200 mAh LiPo with verified discharge capability,210,210,candidate,Measure weight and sag; use external balance charger
+B07,Flight,1,Holybro Pixhawk 6C Mini,40,40,candidate,Confirm exact dimensions firmware and connector revisions
+B08,Flight,1,Compatible power module and leads,22,22,candidate,Verify max voltage current and connector with FC vendor
+B09,Flight,1,Holybro H-Flow DroneCAN downward optical flow plus range,18,18,candidate,Validate orientation light and floor texture
+B10,Flight,1,Compatible RC receiver and antenna,8,8,candidate,Independent pilot override and configured failsafe
+B11,Compute,1,Raspberry Pi Zero 2 W plus microSD,15,15,candidate,5 V regulated supply and strain relief
+B12,Vision,1,Camera Module 3 Wide plus Zero CSI cable,8,8,candidate,Calibrate lens and check cable retention
+B13,Power,1,4S-input 5 V 3 A buck regulator with protection,12,12,candidate,Measure ripple and heat with loads
+B14,Light,1,5 V LED module <=3 W and diffuser,22,22,candidate,Measure lumens thermal and EMI; separate switch
+B15,Structure,1,Accessory deck bracket mounting and housing,35,35,estimate,CAD bench prototypes only; weigh printed parts
+B16,Payload,1,Positive-closure pouch and secondary retention,12,12,candidate,Proof load and CG check
+B17,Payload,1,Test mass non-fragile,30,30,target,No live object or liquid
+B18,Power,1,Connectors wiring straps and protective hardware,30,30,estimate,Size from actual currents and retention
+B19,Reserve,1,Unallocated mass contingency,77,77,estimate,Do not treat reserve as physical part

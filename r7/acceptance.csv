@@ -1,0 +1,10 @@
+ID,Item,Acceptance,Status
+M01,Incoming parts,Exact revision and verified supplier documents,OPEN
+M02,Shell,No cracks interference or cable pinch in fit check,OPEN
+M03,Structure,Independent load path and engineer-approved tests,OPEN
+M04,Guard,Containment and impact qualification by facility,OPEN
+M05,Electrical,Verified current voltage fusing and wiring insulation,OPEN
+M06,Thermal,Measured pack and electronics within vendor ratings,OPEN
+M07,CG,As-built balance within approved vehicle limits,OPEN
+M08,Payload,Positive retention proof test under engineer-approved load,OPEN
+M09,Traceability,Serials BOM and assembly revision logged,OPEN

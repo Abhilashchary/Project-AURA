@@ -1,0 +1,38 @@
+{
+  "0.35": {
+    "mass_g": 1033.09,
+    "disk_area_m2": 0.05067074790974978,
+    "induced_ideal_w": 92.47066307088193,
+    "estimated_total_w": 280.2018944882341,
+    "hover_min": 5.577692480825203,
+    "required_static_gf_per_motor": 516.545,
+    "nominal_current_a": 18.932560438394194,
+    "helium_diameter_m": 1.2340045057457347,
+    "rotor_center_gap_mm": 85.13203435596424,
+    "envelope_mm": 362.13203435596427
+  },
+  "0.48": {
+    "mass_g": 1033.09,
+    "disk_area_m2": 0.05067074790974978,
+    "induced_ideal_w": 92.47066307088193,
+    "estimated_total_w": 208.64721473100403,
+    "hover_min": 7.490538524633194,
+    "required_static_gf_per_motor": 516.545,
+    "nominal_current_a": 14.097784779121893,
+    "helium_diameter_m": 1.2340045057457347,
+    "rotor_center_gap_mm": 85.13203435596424,
+    "envelope_mm": 362.13203435596427
+  },
+  "0.6": {
+    "mass_g": 1033.09,
+    "disk_area_m2": 0.05067074790974978,
+    "induced_ideal_w": 92.47066307088193,
+    "estimated_total_w": 170.1177717848032,
+    "hover_min": 9.187047206196794,
+    "required_static_gf_per_motor": 516.545,
+    "nominal_current_a": 11.49444403951373,
+    "helium_diameter_m": 1.2340045057457347,
+    "rotor_center_gap_mm": 85.13203435596424,
+    "envelope_mm": 362.13203435596427
+  }
+}

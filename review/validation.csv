@@ -1,0 +1,10 @@
+Gate,Owner,Method,Required evidence,Current disposition
+Containment,Mechanical lead,Test actual guarded combination under approved fixture protocol,Guard retention and fragment access assessment plus guarded thrust >=516.55 gf per motor at budget,OPEN
+Power,Electrical lead,Exercise loads on instrumented bench,Pinout signed by two reviewers and rails within vendor limits during transient and peak current,OPEN
+Thermal,Electrical lead,Still-air dwell through steady state at design ambient,Measured component temperatures plus uncertainty inside manufacturer limits,OPEN
+Coverage,Perception lead,Map blind sectors using dark glossy and oblique obstacles,Travel inhibited wherever stopping envelope lacks validated sensing,OPEN
+Estimator and control,Flight lead,PX4 SITL then motor-disabled HIL on pinned versions,Verified frame signs and mode transitions for pilot override stale input lost link low battery,OPEN
+Dock,Mechanical lead,Place inert article at approach offset extremes and inspect under load,No tip contact interference or sensor obstruction; stable pack removal,OPEN
+Human interface,HCI lead,Station-only consent and task trials with agreed data policy,Document ASR errors camera permission and deletion exercise,OPEN
+Acoustics,Test lead,Measure A-weighted sound at stated distance and thrust in calibrated room,Background and aircraft levels with uncertainty plus independently agreed target,OPEN
+Flight,Facility lead,Review previous gates then controlled isolated trials,Independent signoff against facility plan and recorded abort outcomes,OPEN

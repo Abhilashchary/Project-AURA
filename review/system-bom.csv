@@ -1,0 +1,10 @@
+Subsystem,Item,Qty,Prototype selection or constraint,Release evidence required
+Station,Compute host,1,Existing Linux laptop with browser and optional local model runtime,Measure response latency and memory with selected model
+Station,Microphone and speaker,1 set,Integrated host audio,Document privacy settings and speech intelligibility
+Station,Local network,1,Existing isolated access point,Verify encryption and client isolation policy
+Dock,Pad,1,450 x 450 x 6 mm inert plate per dock.scad,Select flat nonconductive nonflammable material and verify stability
+Dock,Fiducial,1,Matte print compatible with chosen detector,Document dictionary ID and measured scale
+Charging,External balance charger,1,Pack manufacturer compatible 4S unit,Verify chemistry cell connector polarity and current limits
+Charging,Charger supply,1,Matched to selected charger,Document supply rating and protection
+Control,Independent pilot transmitter,1,Matched to aircraft receiver,Verify link loss and override on rig
+Test,Station and vehicle data leads,1 set,Matched USB and service leads,Verify pinout and strain relief

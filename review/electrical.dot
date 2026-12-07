@@ -1,0 +1,11 @@
+digraph AURA {
+graph [rankdir=LR, bgcolor="white", label="AURA | power and signal topology | interface review",labelloc=t];
+node [shape=box,style=rounded,fontname=Helvetica];
+pack [label="Removable 4S pack"]; esc [label="4-channel ESC"]; fc [label="Pixhawk 6C Mini B"];
+pack -> distribution [label="W01"]; distribution -> esc [label="W02"];
+esc -> motors [label="W03 x4"]; distribution -> power_module -> fc;
+fc -> esc [label="W05 signal + return"]; fc -> flow [label="W06 CAN"]; receiver -> fc [label="W07"];
+distribution -> buck [label="W08"]; buck -> pi [label="W09 5 V"]; pi -> camera [label="W10 CSI"]; buck -> light [label="W11 switched"];
+pi -> station [style=dashed,label="W12 data"]; station -> fc [style=dashed,label="W13 bench USB"];
+charger -> pack [style=dotted,label="W14 removed pack only"];
+}

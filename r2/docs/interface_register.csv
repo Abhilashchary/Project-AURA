@@ -1,0 +1,13 @@
+ID,Interface,Target,Verification,Status
+M01,Cover to nominal guard,7.83 mm static plan clearance,Measure real parts and deflection,Digital only
+M02,Cover to electronics,No overlap in envelope model,OpenSCAD intersection plus real harness fit,Digital only
+M03,Tray to structural frame,Independent supports and positive retention,Component-specific mounting design and load review,Open
+M04,Cover to frame,Removable captive fasteners independent of flight structure,Vibration and detachment tests,Open
+M05,Battery retention,Two independent means of retention,Inspect strap routing and inert proof test,Open
+M06,Camera aperture,40 x 40 nominal,Full-frame corner image and actual lens fit,Open
+M07,Downward range and flow,Unobstructed sensor with payload,Calibration and lighting tests,Open
+M08,Thermal,Component temperatures within vendor ratings,Instrumented bench test without rotors,Open
+M09,Payload,30 g closed pouch retained with secondary strap,Proof load and CG loaded/unloaded,Open
+M10,Landing clearance,Landing structure below payload and sensor,Actual frame and landing gear design,Open
+M11,Propeller containment,Qualified top bottom and side access/fragment protection,Independent test and review,Blocker
+M12,Software,18 inherited tests pass,Re-run Python test suite,Passed software only
