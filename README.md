@@ -1,6 +1,6 @@
 # Project AURA by Resol
 
-[Open the illustrated design guide](https://project-aura-by-resol.humaneseed8.chatgpt.site) · [Contact the project](https://github.com/Abhilashchary/Project-AURA/issues)
+**[Live Project AURA website](https://project-aura-by-resol.humaneseed8.chatgpt.site)** · [Contact the project](https://github.com/Abhilashchary/Project-AURA/issues)
 
 
 A research prototype for a flying work light, camera and personal computer. Start with **site/index.html** for the illustrated design guide, **review/** for the current budget and test results, and **LICENSE.md** for reuse terms. For local operation follow the commands below. Earlier private-release notes are preserved as project history.
